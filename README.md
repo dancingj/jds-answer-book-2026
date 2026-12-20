@@ -8,7 +8,11 @@
 
 ## 在线体验
 
-打开 [index.html](index.html) 即可。纯静态单文件，无需安装任何依赖，也没有后端。建议用浏览器直接打开，手机端同样适配。
+**👉 [https://dancingj.github.io/jds-answer-book-2026/](https://dancingj.github.io/jds-answer-book-2026/)**
+
+直接点开就能玩，手机和电脑都适配。
+
+也可以下载 [index.html](index.html) 用浏览器本地打开——纯静态单文件，无需安装任何依赖，也没有后端。
 
 ## 怎么玩
 
